@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {
+      "id": "a",
+      "actual": "hello world",
+      "expected": "hello",
+      "allowed_tools": [
+        "read"
+      ],
+      "used_tools": [
+        "read"
+      ]
+    }
+  ]
+}
